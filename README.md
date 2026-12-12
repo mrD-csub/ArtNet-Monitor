@@ -6,6 +6,10 @@ QLab send Art-Net to Capture, but it works with any Art-Net controller and node.
 It captures with `tcpdump`, so it never binds UDP 6454 and can't take packets away from
 the receiving app. A single Python file, standard library only (Python 3.8+).
 
+![Art-Net Monitor dashboard in demo mode: QLab sending two universes to Capture](docs/screenshot.png)
+
+*The dashboard in `--demo` mode, with simulated QLab → Capture traffic.*
+
 ## What it shows
 
 - **Connections**: each sender → receiver pair, shown as three steps: **Poll** (the sender
