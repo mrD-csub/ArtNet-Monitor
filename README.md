@@ -46,3 +46,7 @@ including loopback, so it works whether QLab and Capture are on one Mac or two.
   `--idle` if that's noisy.
 - Lost-packet counts need the sender to number its packets (Art-Net sequence ≠ 0).
 - If no Poll/Reply steps appear, the sender isn't doing Art-Net discovery; DMX still shows.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
